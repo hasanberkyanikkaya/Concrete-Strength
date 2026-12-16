@@ -79,7 +79,7 @@ Tested with Python 3.15 + PyTorch (CPU).
 **Reused resources / tools**
 - No code was copied from external projects.
 - AI assistance: code was developed with the help of an AI coding assistant
-  (Claude Code, Anthropic). <!-- Check the course policy on AI use and edit as needed. -->
+  (Claude Code, Anthropic).
 
 ## Citation
 I-Cheng Yeh, "Modeling of strength of high performance concrete using artificial
